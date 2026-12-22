@@ -1,0 +1,17 @@
+jmdict-en.sqlite — JMdict (English edition), converted for 雪镜 Translator
+
+This package contains a database converted from JMdict_e. JMdict is the property of the Electronic Dictionary
+Research and Development Group (EDRDG), Monash University, and is used in conformance with the Group's licence:
+  https://www.edrdg.org/edrdg/licence.html
+Project page: https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project
+Source file:  https://www.edrdg.org/pub/Nihongo/JMdict_e.gz
+
+Licence: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), see LICENSE.txt.
+This database is an adaptation and is distributed under the same licence. No copyright is claimed over the data.
+
+Changes: format only. Entries are stored in SQLite for lookup; JMdict entity codes are kept as short codes; nothing
+from the English glosses is rewritten. The download time, the source's Last-Modified date and the SHA-256 of the source
+file are recorded in the database's meta table (downloaded_at, source_version, source_sha256).
+
+Updates: the package is rebuilt for every 雪镜 Translator release and at least every 3 months, as EDRDG requires.
+Converter: Tools/LookupBuilder in the 雪镜 Translator source (GPL v3).

@@ -1,0 +1,16 @@
+ecdict.sqlite — ECDICT (English → Chinese / English dictionary), converted for 雪镜 Translator
+
+ECDICT by skywind3000 (Linwei), https://github.com/skywind3000/ECDICT , MIT License (see LICENSE.txt).
+Source file: https://raw.githubusercontent.com/skywind3000/ECDICT/master/ecdict.csv
+
+ECDICT's English definitions and word forms were produced with Princeton WordNet. WordNet 3.0 Copyright 2006 by
+Princeton University. All rights reserved. The WordNet licence, with its copyright notice and disclaimer, is
+reproduced in LICENSE.txt as that licence requires.
+
+Changes: the word, phonetic, Chinese translation, English definition and inflection columns are kept and stored in
+SQLite; a few wrong entries are corrected during conversion (EcdictCorrections in
+Source/LookupDictionaryBuilder.Ecdict.cs of the 雪镜 Translator source).
+
+Note: ECDICT gathers its data from many sources over the years and states it under MIT; the origin of each entry is
+not documented upstream and has not been checked independently. If a rights holder objects, the package will be
+withdrawn from this repository.

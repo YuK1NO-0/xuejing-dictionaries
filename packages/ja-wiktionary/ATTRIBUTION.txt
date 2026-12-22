@@ -1,0 +1,16 @@
+ja-wiktionary.sqlite — Japanese Wiktionary (ウィクショナリー日本語版), section 「日本語」, converted for 雪镜 Translator
+
+Text by Wiktionary contributors, https://ja.wiktionary.org/ , available under Creative Commons Attribution-ShareAlike
+4.0 International (CC BY-SA 4.0), see LICENSE.txt (Wikimedia Terms of Use:
+https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use).
+Extracted by Wiktextract / kaikki.org (Tatu Ylonen), https://kaikki.org/jawiktionary/
+Source file: https://kaikki.org/jawiktionary/日本語/kaikki.org-dictionary-日本語.jsonl.gz
+
+This database is an adaptation and is distributed under the same licence.
+
+Changes: only headwords, readings, spellings, parts of speech and definitions are kept; examples, translations and
+conjugation tables are dropped; the result is stored in SQLite. The download time, the source's Last-Modified date and
+the SHA-256 of the source file are recorded in the database's meta table.
+
+Updates: rebuilt for every 雪镜 Translator release and at least every 3 months.
+Converter: Tools/LookupBuilder in the 雪镜 Translator source (GPL v3).
